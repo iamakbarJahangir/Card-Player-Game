@@ -67,4 +67,4 @@ Run them in Unity from **Window → General → Test Runner → EditMode → Run
 ## Author
 
 **Akbar Jahangir** – Unity Mobile Game Developer
-[LinkedIn](https://www.linkedin.com/in/akbarjahangir) · [YouTube](https://www.youtube.com/@akbarjahangirdev) · [Portfolio](https://claude.ai/artifact/E46KJeiCwfFj1VmHad8PPD) · jahangirakbar015@gmail.com
+[LinkedIn](https://www.linkedin.com/in/akbarjahangir) · [YouTube](https://www.youtube.com/@akbarjahangirdev) · [Portfolio](https://iamakbarjahangir.github.io) · jahangirakbar015@gmail.com
